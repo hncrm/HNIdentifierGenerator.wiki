@@ -13,9 +13,9 @@
 
 ### Getting Started
 
-Using the Identifier Generator for your custom and out of the box entities is simple.  Simply create a configuration item for the identifier and apply the configuration item against the required attribute in the entity that requires to generate the Identifer.  
+Using the Identifier Generator for your custom and out of the box entities is simple.  Simply create a configuration item for the identifier and apply the configuration item against the required attribute in the entity that requires to generate the Identifier.  
 
-#### 1. Configure Identifier settings
+#### 1. [Configure Identifier Config item](https://github.com/hncrm/HNIdentifierGenerator/wiki/Create-Identifier-Config-item)
 
 
 #### 2. Utilise Identifier Generator with your entities
