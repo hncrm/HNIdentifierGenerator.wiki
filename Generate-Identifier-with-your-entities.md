@@ -12,9 +12,9 @@ To use Identifier Generator on your form simple perform two steps
 Function:  **hn_GenerateId**
 Parameters:  '**IDENTIFER_CONFIG_NAME**', '**FORM_ATTRIBUTE_NAME**'
 
-**IDENTIFIER_CONFIG_NAME**:  This is the value from _Name_ attribute of the Identifier configuration record.
+* **IDENTIFIER_CONFIG_NAME**:  This is the value from _Name_ attribute of the Identifier configuration record.
 
-**FORM_ATTRIBUTE_NAME**: This is the underlying _Field Name_ of your form attribute.  Not the display name of the form attribute.
+* **FORM_ATTRIBUTE_NAME**: This is the underlying _Field Name_ of your form attribute.  Not the display name of the form attribute.
 
 **_NOTE_**:  Do not select 'Pass execution context as first parameter'
 
