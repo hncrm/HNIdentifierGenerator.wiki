@@ -26,7 +26,7 @@ Attribute Name | Description
 **Reset Prefix** | The maximum length of the generated Identifier value.  This exclude the Prefix and Postfix values.
 **Current Id** | The current value of auto-number.
 
-#### Screenshot example of configuration setting to generate an identifier in Sequential mode 
+#### Example screenshot of configuration setting to generate an identifier in Sequential mode 
 ![Sequential](https://github.com/hncrm/HNIdentifierGenerator/raw/master/Images/Sequential.PNG)
 
 ### Settings specific to Random Numeric generation mode
@@ -37,7 +37,7 @@ Attribute Name | Description
 **Minimum** | The value to increment each time a request is made to generate the Identifier.
 **Maximum** | The Reset pattern to use when resetting the auto-number.  Current supported reset patterns are.  <br/> 
 
-#### Screenshot example of configuration setting to generate an identifier in Random Numeric only mode 
+#### Example screenshot of configuration setting to generate an identifier in Random Numeric only mode 
 ![Random Number](https://github.com/hncrm/HNIdentifierGenerator/raw/master/Images/RandomNumber.PNG)
 
 ### Settings specific to Random Alph-Numeric generation mode
@@ -45,5 +45,5 @@ Attribute Name | Description
 -------------- | -----------
 **Length** | The maximum length of the generated Identifier value.  
 
-#### Screenshot example of configuration setting to generate an identifier in Random Alpha-Numeric mode 
+#### Example screenshot of configuration setting to generate an identifier in Random Alpha-Numeric mode 
 ![Random](https://github.com/hncrm/HNIdentifierGenerator/raw/master/Images/Random.PNG)
