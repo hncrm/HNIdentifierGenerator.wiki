@@ -11,12 +11,16 @@
 * Supports client-side generation
 * Supports custom and out of the box entities
 
+### Download
+
+#### [Proceed to Releases area to Download](https://github.com/hncrm/HNIdentifierGenerator/releases)
+
 ### Getting Started
 
-Using the Identifier Generator for your custom and out of the box entities is simple.  Simply create a configuration item for the identifier and apply the configuration item against the required attribute in the entity that requires to generate the Identifier.  
+Using the Identifier Generator for your custom and out of the box entities is simple.  Simply create a configuration item for the identifier and apply the configuration item against the required attribute in the entity that requires to generate the Identifer.  
 
-#### 1. [Configure Identifier Config item](https://github.com/hncrm/HNIdentifierGenerator/wiki/Create-Identifier-Config-item)
+#### 1. [Configure Identifier settings](https://github.com/hncrm/HNIdentifierGenerator/wiki/Create-Identifier-Config-item)
 
 
-#### 2. [Utilise Identifier Generator with your entities](https://github.com/hncrm/HNIdentifierGenerator/wiki/Utilise-Identifier-config-item)
+#### 2. [Generate Identifier with your entities](https://github.com/hncrm/HNIdentifierGenerator/wiki/Utilise-Identifier-config-item)
   
